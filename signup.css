@@ -1,0 +1,89 @@
+*{
+    padding: 0px;
+    margin: 0px;
+   
+}
+body{
+    background-color: #c3eaff;
+
+}
+header{
+    padding: 0px;
+    margin: 0px;
+    height: 160px;
+    background-color: #59c5ff;
+    color: black;
+     justify-content: center;
+    align-items: center;
+}
+
+.logo{
+
+    width: 1020px;
+    height: 120px;
+    margin: 0px 0px 0px 40px ;
+    display: flex;
+     justify-content: center;
+    align-items: center;
+    }
+ 
+.nav{
+    text-align: right;
+    margin-right: 10px;
+     color: orange;
+}
+a{
+    padding: 5px 15px 5px 15px;
+    border-radius: 30px;
+    display: flexbox;
+    margin-top: 10px;
+    color:black;
+    text-decoration: none;
+    margin-right: 80px;
+     color: black;
+     width: 10px;
+}
+a:hover{
+    color: black;
+    background-color: #c3eaff;
+}
+main{
+    height: 2650px;
+    border-radius: 2px;
+    border-color: black;
+    text-align: center;
+    font-size: 200px;
+}
+.A{
+    display: flex;
+     margin: 10px 20px 30px 40px;
+    font-size: large;
+   }
+
+form{
+    border: 1px solid black;
+    border-radius: 30px;
+    margin: 100px 20pc 100px 300px;
+    padding: 50px;
+}
+input{
+    padding: 5px;
+    border-radius: 10px;
+    border: 1px solid black;
+}
+button{
+    padding: 4px 20px 4px 20px;
+    border-radius: 30px;
+    background-color: white;
+    color: black;
+}
+button:hover{
+    background-color: black;
+    color: white;
+}
+footer{
+    height: 100px;
+    background-color: #59c5ff;
+    color: black;
+    text-align: center;
+}
