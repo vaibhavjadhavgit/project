@@ -1,0 +1,248 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Times New Roman', Times, serif;
+    
+}
+body{
+    background-color: white;
+    
+    font-size: 25px;
+
+
+
+}
+header{
+    font-size: 30px;
+    padding: 0px;
+    margin: 0px;
+    height: 160px;
+    background-color:#59c5ff;
+    color: black;
+     justify-content: center;
+    align-items: center;
+    
+}
+
+.logo{
+    
+    width: 1020px;
+    height: 120px;
+    margin: 0px 0px 0px 40px ;
+    display: flex;
+     justify-content: center;
+    align-items: center;
+    }
+ 
+.nav{
+    text-align: right;
+    margin-right: 10px;
+}
+a{
+    padding: 5px 15px 5px 15px;
+    border-radius: 30px;
+    display: flexbox;
+    margin-top: 10px;
+    color:rgb(210, 12, 12);
+    text-decoration: none;
+    margin-right: 80px;
+     color: black;
+     width: 10px;
+}
+
+
+main{
+    height: 3000px;
+    border-radius: 2px;
+    border-color: black;
+    text-align: center;
+}
+
+
+
+.face{
+    font-size: 50px;
+    padding: 150px 50px 50px 150px;
+    height: 400px;
+    color: white;
+    margin: 1px 20px 1px 20px;
+    border-radius: 30px;
+    background-image: url(https://static.vecteezy.com/system/resources/previews/038/258/142/non_2x/programming-code-coding-or-hacker-sign-programming-code-icon-made-with-binary-code-in-wireframe-hand-digital-binary-data-and-digital-code-matrix-background-with-digits-1-0-illustration-vector.jpg);
+     background-size: cover;
+  background-position: center;
+
+
+
+}
+
+
+.A{
+  
+     margin: 10px 20px 30px 40px;
+    font-size: large;
+   }
+.a{
+    padding-top: 20px;
+    padding-left: 10px;
+    height: 250px;
+    width: 450px;
+    border-radius: 30px;
+    background-image: url("https://media.licdn.com/dms/image/v2/D4D12AQEnme-jTMLhpQ/article-cover_image-shrink_600_2000/article-cover_image-shrink_600_2000/0/1699277191839?e=2147483647&v=beta&t=gmB8ZX8jxxlVzzOjRjndYmsFOGW0JcoqvNsHg6bI2lw");
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 4px 100px black;
+ 
+   }
+.a:hover{
+    background-color:#78ccf8;
+}
+
+
+
+.B{
+      
+     margin: 10px 20px 30px 40px;
+    font-size: large;
+   }
+.b{
+    padding-top: 20px;
+    height: 250px;
+    width: 450px;
+    border-radius: 30px;
+    background-image: url("https://newgensoft.com/resources/wp-content/uploads/sites/6/2025/01/Future-of-GenAI.jpg");
+    box-shadow: 0 4px 100px black;
+  background-size: cover;
+  background-position: left;
+}
+.b:hover{
+     background-color:#78ccf8;
+}
+
+
+.C{
+    
+     margin: 10px 20px 30px 40px;
+    font-size: large;
+     }
+.c{
+    padding-top: 20px;
+    height: 250px;
+    width: 450px;
+    border-radius: 30px;
+     background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV2ihXdthzjqeqT2inbeYkFxWCnFDwqYIzpnoayb73sS4cWTv2Y7LN3E3Y&s=10");
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 4px 100px black;
+}
+.c:hover{
+     background-color:#78ccf8;
+}
+
+
+.D{
+    
+     margin: 10px 20px 30px 40px;
+    font-size: large;
+}
+.d{
+      padding-top: 20px;
+    height: 250px;
+    width: 450px;
+     border-radius: 30px;
+     background-image: url("https://www.wonderfulpcb.com/wp-content/uploads/2025/10/28b4eec6c5eb4afbb836e3dae5b9b2b5.jpg");
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 4px 100px black;
+}
+.d:hover{
+     background-color:#78ccf8;
+}
+.E{
+    
+     margin: 10px 20px 30px 40px;
+    font-size: large;
+}
+.e{
+     padding-top: 20px;
+    height: 250px;
+    width: 450px;
+     border-radius: 30px;
+     background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSPnT8aGn_g2kfxHMC5MIbF81VnWOGBqBwMd31C-2k6Zw&s=10");
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 4px 100px black;
+
+}
+.abc{
+    display: flex;
+     justify-content: center;
+    align-items: center;
+}
+.de{
+    display: flex;
+     justify-content: center;
+    align-items: center;
+}
+.F{
+    
+     margin: 10px 20px 30px 40px;
+    font-size: large;
+}
+.f{
+      padding-top: 20px;
+    height: 300px;
+    width: 450px;
+     border-radius: 30px;
+     background-image: url("https://as1.ftcdn.net/v2/jpg/05/15/64/04/1000_F_515640411_OqqR0RBCCWu9zUlvcb7mBNuXEYIJnY3H.jpg");
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 4px 100px black;
+
+}
+.G{
+   
+     margin: 10px 20px 30px 40px;
+    font-size: large;
+}
+.g{
+      padding-top: 20px;
+    height: 300px;
+    width: 450px;
+     border-radius: 30px;
+     background-image: url("https://as2.ftcdn.net/v2/jpg/00/75/92/23/1000_F_75922336_Jz2QgNOx7dnRea9ZI6yQTDtn1vHq5ejF.jpg");
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 4px 100px black;
+
+}
+.I{
+    
+     margin: 10px 20px 30px 40px;
+    font-size: large;
+}
+.i{
+     padding-top: 20px;
+    height: 300px;
+    width: 450px;
+     border-radius: 30px;
+     background-image: url("https://as2.ftcdn.net/v2/jpg/00/75/92/23/1000_F_75922332_V8jiJ9I2F9d9HqV7RtPzUAxr5s7YHWOd.jpg");
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 4px 100px black;
+
+}
+.fgi{
+    display: flex;
+     justify-content: center;
+    align-items: center;
+}
+.FLEX{
+    display: flex;
+
+}
+footer{
+    height: 100px;
+    background-color: #59c5ff;
+    color: black;
+    text-align: center;
+}
